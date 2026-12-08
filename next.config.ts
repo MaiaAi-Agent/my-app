@@ -11,6 +11,10 @@ const nextConfig: NextConfig = {
         source: "/paid-mini-ai-automator-2",
         destination: "/paid-mini-ai-automator-2.html",
       },
+      {
+        source: "/paid-mini-ai-automator-3",
+        destination: "/paid-mini-ai-automator-3.html",
+      },
     ];
   },
 };
