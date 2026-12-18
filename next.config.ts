@@ -4,6 +4,10 @@ const nextConfig: NextConfig = {
   async rewrites() {
     return [
       {
+        source: "/claude-code-start",
+        destination: "/claude-code-start.html",
+      },
+      {
         source: "/paid-mini-ai-automator-1",
         destination: "/paid-mini-ai-automator-1.html",
       },

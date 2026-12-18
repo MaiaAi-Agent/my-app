@@ -1,0 +1,49 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--accent:#fa824c;scroll-behavior:smooth;background:#0d0b0a;color:#f4f0eb;font:16px Arial,sans-serif}
+body{margin:0;overflow-x:clip}
+.wrap{width:min(87%,1240px);margin:auto}
+.nav,nav,.actions,.features,.features div{display:flex;align-items:center}
+.nav{height:90px;justify-content:space-between;border-bottom:1px solid #ffffff19}
+.logo{width:137px;height:57px;overflow:hidden;display:block}
+.logo img{width:131%;margin:-20.5% 0 0 -15.3%;display:block}
+nav{gap:38px;font-size:.94rem}
+a{color:inherit;text-decoration:none;transition:.2s}
+nav a:hover{color:var(--accent)}
+.pill{padding:13px 22px;border:1px solid #ffffff49;border-radius:40px}
+.hero{position:relative;padding:clamp(64px,6vw,100px) 0}
+.art{position:absolute;width:68%;right:-7.4%;top:50%;transform:translateY(-49%);pointer-events:none;mask-image:linear-gradient(90deg,transparent 4%,black 38%,black 89%,transparent),linear-gradient(transparent,black 16%,black 80%,transparent 98%);mask-composite:intersect}
+canvas{display:block;width:100%;image-rendering:pixelated}
+.copy{position:relative;width:55%}
+h1,h2,h3,p,ul{margin:0}
+h1{font-size:clamp(3rem,7.4vw,6.65rem);letter-spacing:-.068em;line-height:1;font-weight:700;white-space:nowrap}
+span,label{color:var(--accent)}
+strong{display:block;font-size:.435em;line-height:1.09;letter-spacing:-.048em;font-weight:500;margin-top:18px}
+p{line-height:1.57;color:#bcb5ae;font-size:1.125rem}
+.copy p{max-width:525px;width:89%;margin:25px 0 33px}
+.actions{gap:26px}
+.btn{background:#f77a41;color:#190e09;font-size:1rem;font-weight:bold;display:inline-block;padding:19px 29px;border-radius:40px;text-align:center}
+.btn:hover{background:#ff995f;transform:translateY(-2px)}
+.price{font-size:1.25rem;font-weight:bold;letter-spacing:-.035em}
+small{display:block;color:#bcb5ae;font-size:.875rem;font-weight:400;margin-top:3px;letter-spacing:0}
+.features{border-block:1px solid #ffffff21;padding:35px 0;justify-content:space-around;line-height:1.4;color:#dfd9d3}
+.features div{gap:19px;flex:1;justify-content:center}
+.features div+div{border-left:1px solid #ffffff24}
+svg{width:32px;stroke:var(--accent);stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round;flex:none}
+#programs{padding:95px 0}
+h2{font-size:clamp(2rem,3.7vw,3.35rem);letter-spacing:-.055em;margin-bottom:40px;line-height:1.06}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+article{background:#191715;border:1px solid #ffffff18;border-radius:22px;padding:clamp(24px,3vw,48px);display:flex;flex-direction:column}
+article+article{background:radial-gradient(ellipse at top right,#412218,transparent 60%),#191715}
+label{font:1rem monospace}
+h3{font-size:clamp(1.6rem,2.65vw,2.6rem);letter-spacing:-.05em;margin:18px 0 10px}
+article p{min-height:3.2em;margin-bottom:28px}
+ul{list-style:none;padding:0;margin:12px 0 27px;line-height:1.5;color:#d0c9c4}
+li{padding:5px 0 5px 26px;position:relative}
+li:before{content:'✓';color:var(--accent);position:absolute;left:0}
+footer{margin-top:auto;padding:24px 0;border-top:1px solid #ffffff20;font-weight:bold}
+@media(max-width:1000px){.wrap{width:91%}.art{right:-4.8%}.features div{gap:10px}.copy p{font-size:1rem}.actions{gap:16px}.btn{padding:17px 20px}.price{font-size:1.1rem}.features{font-size:.95rem}}
+@media(max-width:800px){
+.wrap{width:89%}.nav{height:74px}.logo{width:106px;height:45px}nav a:first-child{display:none}.pill{font-size:.875rem;padding:11px 16px}
+.hero{padding:41px 0 0;display:flex;flex-direction:column}.art{position:relative;transform:none;right:auto;width:112%;margin:-22px -6% -12px;order:2;mask-image:linear-gradient(transparent,black 21%,black 78%,transparent 98%)}.copy{width:100%;z-index:1}h1{font-size:min(13.7vw,5rem)}strong{font-size:min(7.3vw,2.45rem);margin-top:13px}.copy p{width:100%;margin:18px 0 24px}.actions{gap:4vw}.btn{padding:16px 4vw;font-size:.92rem}small{font-size:.8rem}.features{display:grid;gap:22px;justify-content:start;padding:27px 0}.features div{justify-content:flex-start;gap:20px;font-size:1rem}.features div+div{border:0}.cards{grid-template-columns:1fr}#programs{padding:55px 0}h2{margin-bottom:27px}article p{min-height:auto;font-size:1rem}}
+@media(max-width:370px){.actions{flex-wrap:wrap}.price{font-size:1rem}small{display:inline;margin-left:6px}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
